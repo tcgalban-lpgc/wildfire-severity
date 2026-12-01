@@ -16,7 +16,7 @@ Remote sensing and geospatial analysis project assessing the burn severity and s
 ## Key Results & Official Validation
 * **Estimated Spectral Burned Area ($\text{dNBR} \ge 0.10$):** **353.4 hectares**.
 * **Validation against Official Assessment:** The spatial footprint closely matches the official severity map published by the Environmental Service of **Cabildo de Gran Canaria** (**431 ha** total operational perimeter; 113 ha high severity, 163 ha moderate, 154 ha low/unburned):
-  **[Official Report & Map – Cabildo de Gran Canaria (Aug 1, 2023)](https://grancanaria.com)**
+  **[Official Report & Map – Cabildo de Gran Canaria (Aug 1, 2023)](https://cabildo.grancanaria.com/w/solo-113-de-las-431-hect%C3%A1reas-del-incendio-de-tejeda-presentan-afecci%C3%B3n-de-alta-intensidad)**
 * **Methodological Note:** Whereas the Cabildo's operational assessment applies the Relative Differenced NBR (**RdNBR**, Miller & Thode, 2007) within a field-delineated fire perimeter (431 ha), this automated optical pipeline uses standard **dNBR** thresholding ($\ge 0.10$), capturing ~82% of the total area while excluding unburned interior patches and low-intensity surface burns beneath intact Canary Island pine (*Pinus canariensis*) canopies.
 
 ## Tech Stack
