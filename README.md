@@ -8,7 +8,7 @@ Remote sensing and geospatial analysis project assessing the burn severity and s
 1. **Automated STAC Discovery (`pystac-client`):** Queried the Element 84 Earth Search STAC API to retrieve cloud-free (<10%) Sentinel-2 Level-2A scenes immediately before (**July 9, 2023**) and after (**August 8, 2023**) the wildfire event.
 2. **Spectral Index Computation (`rasterio`, `numpy`):**
    * Aligned Near-Infrared (**NIR - Band 8**, 10 m) and Short-Wave Infrared (**SWIR2 - Band 12**, 20 m) bands to a unified 10 m UTM 28N (`EPSG:32628`) grid. Selected `NIR` and `SWIR2` over `NDVI` (`RED`) due to their superior sensitivity to vegetation moisture loss and char/ash in dry summer Mediterranean/Macaronesian ecosystems.
-   * Computed the **Normalized Burn Ratio (NBR)** for both dates and derived the **Differenced NBR ($\text{dNBR} = \text{NBR}_{\text{pre}} - \text{NBR}_{\text{post}}$)**.
+   * Computed the **Normalized Burn Ratio (NBR)** for both dates and derived the **Differenced NBR** (`dNBR = NBR_pre - NBR_post`).
 3. **Severity Classification, Vectorization & Cartography (`geopandas`, `shapely`, `QGIS`):**
    * Classified burn severity following standard USGS / EFFIS thresholds (`Low`, `Moderate-Low`, `Moderate-High`, `High`).
    * Vectorized the spectrally affected footprint ($\text{dNBR} \ge 0.10$, filtering isolated noise < 1 ha) into a GeoJSON layer (`perimetro_tejeda_2023.geojson`) and produced the final cartographic layout in **QGIS** over high-resolution orthophotography and IGN municipal boundaries.
