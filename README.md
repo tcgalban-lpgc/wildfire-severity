@@ -2,7 +2,7 @@
 
 Remote sensing and geospatial analysis project assessing the burn severity and spectral perimeter of the July 2023 forest fire in the summit of **Gran Canaria** (originating in **Tejeda** and spreading across **Vega de San Mateo**, **Valsequillo**, and **San Bartolomé de Tirajana**) using multispectral **Sentinel-2 L2A** imagery, Python geospatial libraries, and QGIS.
 
-![Burn Severity Map Gran Canaria July 2023](resultados/mapa_final_tejeda_github.png)
+![Burn Severity Map Gran Canaria July 2023](mapa_resultados_severidad_incendio.png)
 
 ## Methodology & Workflow
 1. **Automated STAC Discovery (`pystac-client`):** Queried the Element 84 Earth Search STAC API to retrieve cloud-free (<10%) Sentinel-2 Level-2A scenes immediately before (**July 9, 2023**) and after (**August 8, 2023**) the wildfire event.
